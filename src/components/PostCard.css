@@ -1,0 +1,16 @@
+.read-more-btn {
+  background: none;
+  border: none;
+  color: #007bff;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+  margin-left: 4px;
+  font-size: inherit;
+  font-weight: normal;
+  line-height: inherit;
+}
+
+.read-more-btn:hover {
+  color: #0056b3;
+}
